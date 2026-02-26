@@ -1,0 +1,208 @@
+/* RESET & BASE STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth; /* Membuat scroll jadi halus */
+}
+
+body {
+    background: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+    background: #121212;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 8%;
+    align-items: center;
+    position: sticky; /* Navigasi tetap di atas saat scroll */
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 600;
+    color: #ff7a00;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    color: #eee;
+    text-decoration: none;
+    font-weight: 400;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ff7a00;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1505666287802-931dc83948e9?q=80&w=1600');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 60px); /* Ukuran font adaptif */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 15px 0 35px;
+    opacity: 0.9;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    background: #ff7a00;
+    padding: 14px 32px;
+    border-radius: 50px; /* Lebih membulat agar modern */
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: all .3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #e66d00;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(255, 122, 0, 0.4);
+}
+
+/* PRODUCT SECTION */
+.container {
+    padding: 80px 8%;
+}
+
+.title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.title::after {
+    content: '';
+    width: 60px;
+    height: 4px;
+    background: #ff7a00;
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+}
+
+/* CARD DESIGN */
+.card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: all .4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 25px;
+    text-align: center;
+    flex-grow: 1;
+}
+
+.card-content h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.card-content p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.price {
+    color: #ff7a00;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+/* FOOTER */
+footer {
+    background: #121212;
+    color: #888;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+    border-top: 3px solid #ff7a00;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav {
+        padding: 15px 5%;
+    }
+    
+    nav ul {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .container {
+        padding: 60px 5%;
+    }
+}

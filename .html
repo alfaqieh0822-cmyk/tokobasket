@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HoopZone - Toko Basket</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f2f4f8;
+}
+
+/* NAVBAR */
+nav{
+    background:#121212;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    padding:18px 8%;
+    align-items:center;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:600;
+    color:#ff7a00;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff7a00;
+}
+
+/* HERO */
+.hero{
+    height:85vh;
+    background:linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+    url('https://images.unsplash.com/photo-1505666287802-931dc83948e9?q=80&w=1600');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin:15px 0 25px;
+}
+
+.btn{
+    background:#ff7a00;
+    padding:13px 28px;
+    border-radius:8px;
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#e66d00;
+}
+
+/* PRODUK */
+.container{
+    padding:70px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:34px;
+    margin-bottom:45px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+}
+
+.card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:22px;
+    text-align:center;
+}
+
+.price{
+    color:#ff7a00;
+    font-weight:600;
+    margin:10px 0 18px;
+    font-size:18px;
+}
+
+/* FOOTER */
+footer{
+    background:#121212;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:34px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">🏀 HoopZone</div>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Produk</a></li>
+        <li><a href="#">Kontak</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h1>Peralatan Basket Terlengkap</h1>
+        <p>Tingkatkan permainanmu dengan gear terbaik!</p>
+        <a href="#produk" class="btn">Belanja Sekarang</a>
+    </div>
+</section>
+
+<!-- PRODUK -->
+<section id="produk" class="container">
+    <h2 class="title">Produk Unggulan</h2>
+
+    <div class="products">
+
+        <!-- SEPATU -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?q=80&w=1200">
+            <div class="card-content">
+                <h3>Sepatu Basket Pro</h3>
+                <p>Nyaman, ringan, dan anti slip.</p>
+                <div class="price">Rp 1.299.000</div>
+                <a href="https://wa.me/6281234567890" class="btn">Beli Sekarang</a>
+            </div>
+        </div>
+
+        <!-- BOLA -->
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=1200">
+            <div class="card-content">
+                <h3>Bola Basket Premium</h3>
+                <p>Grip kuat untuk indoor & outdoor.</p>
+                <div class="price">Rp 450.000</div>
+                <a href="https://wa.me/6281234567890" class="btn">Beli Sekarang</a>
+            </div>
+        </div>
+
+         <!-- JERSEY -->
+        <div class="card">
+           <img src="c:\Users\abdul\Downloads\bju bsket.jpg">
+           <div class="card-content">
+             <h3>Jersey Basket Elite</h3>
+             <p>Bahan adem dan stylish untuk bermain.</p>
+             <div class="price">Rp 299.000</div>
+             <a href="https://wa.me/6281234567890" class="btn">Beli Sekarang</a>
+         </div>
+     </div>
+
+
+<footer>
+© 2026 HoopZone — Toko Basket Modern
+</footer>
+
+</body>
+</html>
